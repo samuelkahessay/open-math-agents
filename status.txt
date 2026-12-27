@@ -1,0 +1,44 @@
+02:02:05 disk use: free 81638MB; base/.git 1117MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/review-rows=1 /home/runner/work/open-math-agents/open-math-agents/spool=1 /home/runner/work/open-math-agents/open-math-agents/base=6283 
+02:12:05 disk use: free 43941MB; base/.git 1117MB; slots .git 5582MB (packs base 1, old 0=0MB private 5=5470MB; loose 70=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6283 /home/runner/work/open-math-agents/open-math-agents/base=6284 
+02:22:06 disk use: free 43940MB; base/.git 1117MB; slots .git 5582MB (packs base 1, old 0=0MB private 5=5470MB; loose 70=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6284 /home/runner/work/open-math-agents/open-math-agents/base=6284 
+02:32:06 disk use: free 43940MB; base/.git 1117MB; slots .git 5582MB (packs base 1, old 0=0MB private 5=5470MB; loose 70=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6284 /home/runner/work/open-math-agents/open-math-agents/base=6284 
+02:35:20 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:35:20 budget pace: 12 calls/min, 34 min to reset, slots allowed 14
+02:35:36 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:35:36 budget pace: 8 calls/min, 34 min to reset, slots allowed 14
+02:35:50 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:35:50 budget pace: 5 calls/min, 34 min to reset, slots allowed 14
+02:36:05 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:36:05 budget pace: 3 calls/min, 33 min to reset, slots allowed 14
+02:36:20 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:36:20 budget pace: 2 calls/min, 33 min to reset, slots allowed 14
+02:36:35 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:36:35 budget pace: 1 calls/min, 33 min to reset, slots allowed 14
+02:36:51 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:36:51 budget pace: 0 calls/min, 33 min to reset, slots allowed 14
+02:37:05 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:37:05 budget pace: 0 calls/min, 32 min to reset, slots allowed 14
+02:37:08 refresh: unchanged main confirmed by GitHub
+02:37:21 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:37:21 budget pace: 0 calls/min, 32 min to reset, slots allowed 14
+02:37:35 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:37:35 budget pace: 0 calls/min, 32 min to reset, slots allowed 14
+02:37:44 pending: previous rejection reasons unavailable
+02:37:50 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:37:50 budget pace: 0 calls/min, 32 min to reset, slots allowed 14
+taken batches: the shared lists could not be read
+02:38:06 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:38:06 budget pace: 0 calls/min, 31 min to reset, slots allowed 14
+02:38:20 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:38:20 budget pace: 0 calls/min, 31 min to reset, slots allowed 14
+02:38:36 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:38:36 budget pace: 0 calls/min, 31 min to reset, slots allowed 14
+02:38:50 budget (GITHUB_TOKEN, limit 5000): core 4447, graphql 4999, queue 0, busy 0/14
+02:38:50 budget pace: 0 calls/min, 31 min to reset, slots allowed 14
+02:39:05 budget (GITHUB_TOKEN, limit 5000): core 4446, graphql 4999, queue 0, busy 0/14
+02:39:05 budget pace: 1 calls/min, 30 min to reset, slots allowed 14
+02:39:10 refresh: unchanged main confirmed by GitHub
+02:39:20 budget (GITHUB_TOKEN, limit 5000): core 4446, graphql 4999, queue 0, busy 0/14
+02:39:20 budget pace: 0 calls/min, 30 min to reset, slots allowed 14
+02:39:35 budget (GITHUB_TOKEN, limit 5000): core 4446, graphql 4999, queue 0, busy 0/14
+02:39:35 budget pace: 0 calls/min, 30 min to reset, slots allowed 14
