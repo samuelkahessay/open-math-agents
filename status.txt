@@ -1,0 +1,41 @@
+22:23:31 disk use: free 81350MB; base/.git 1117MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/review-rows=1 /home/runner/work/open-math-agents/open-math-agents/spool=1 /home/runner/work/open-math-agents/open-math-agents/base=6284 
+22:28:45 budget (GITHUB_TOKEN, limit 5000): core 4248, graphql 4986, queue 526, busy 5/14
+22:28:45 budget pace: 178 calls/min, 11 min to reset, slots allowed 14
+22:29:00 budget (GITHUB_TOKEN, limit 5000): core 4189, graphql 4986, queue 526, busy 5/14
+22:29:00 budget pace: 197 calls/min, 11 min to reset, slots allowed 14
+22:29:15 budget (GITHUB_TOKEN, limit 5000): core 4133, graphql 4986, queue 417, busy 5/14
+22:29:15 budget pace: 206 calls/min, 11 min to reset, slots allowed 14
+22:29:30 budget (GITHUB_TOKEN, limit 5000): core 4074, graphql 4986, queue 417, busy 5/14
+22:29:30 budget pace: 216 calls/min, 11 min to reset, slots allowed 14
+22:29:37 pending: previous rejection reasons unavailable
+taken batches: the newest shared list is 1021127 s old (over 7200)
+22:29:46 budget (GITHUB_TOKEN, limit 5000): core 4015, graphql 4986, queue 302, busy 6/14
+22:29:46 budget pace: 217 calls/min, 10 min to reset, slots allowed 14
+22:30:02 budget (GITHUB_TOKEN, limit 5000): core 3943, graphql 4986, queue 302, busy 6/14
+22:30:02 budget pace: 234 calls/min, 10 min to reset, slots allowed 14
+22:30:20 budget (GITHUB_TOKEN, limit 5000): core 3860, graphql 4986, queue 175, busy 6/14
+22:30:20 budget pace: 248 calls/min, 10 min to reset, slots allowed 14
+22:30:40 budget (GITHUB_TOKEN, limit 5000): core 3770, graphql 5000, queue 37, busy 6/14
+22:30:40 budget pace: 255 calls/min, 9 min to reset, slots allowed 14
+22:31:00 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 5000, queue 37, busy 0/14
+22:31:00 budget pace: 183 calls/min, 9 min to reset, slots allowed 14
+22:31:15 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 5000, queue 0, busy 0/14
+22:31:15 budget pace: 122 calls/min, 9 min to reset, slots allowed 14
+22:31:29 refresh: unchanged main confirmed by GitHub
+22:31:29 refresh: base.lock was busy, 9 tries skipped without waiting
+22:31:30 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 5000, queue 0, busy 0/14
+22:31:30 budget pace: 81 calls/min, 9 min to reset, slots allowed 14
+22:31:45 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 5000, queue 0, busy 0/14
+22:31:45 budget pace: 54 calls/min, 8 min to reset, slots allowed 14
+22:32:00 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 5000, queue 0, busy 0/14
+22:32:00 budget pace: 36 calls/min, 8 min to reset, slots allowed 14
+22:32:16 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 5000, queue 0, busy 0/14
+22:32:16 budget pace: 24 calls/min, 8 min to reset, slots allowed 14
+22:32:30 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 5000, queue 0, busy 0/14
+22:32:30 budget pace: 16 calls/min, 8 min to reset, slots allowed 14
+22:32:46 pending: previous rejection reasons unavailable
+22:32:46 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 4999, queue 0, busy 0/14
+22:32:46 budget pace: 10 calls/min, 7 min to reset, slots allowed 14
+taken batches: the newest shared list is 1021315 s old (over 7200)
+22:33:00 budget (GITHUB_TOKEN, limit 5000): core 3757, graphql 4999, queue 0, busy 0/14
+22:33:00 budget pace: 6 calls/min, 7 min to reset, slots allowed 14
